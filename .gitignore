@@ -1,0 +1,17 @@
+.vs/
+.vscode/
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+
+*.user
+*.suo
+*.obj
+*.pdb
+*.exe
+*.ilk
+
+.env
